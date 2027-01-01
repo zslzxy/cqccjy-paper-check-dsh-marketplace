@@ -13,7 +13,7 @@
       "name": "dsh-cqccjy-weipu-paper-check",
       "title": {
         "en": "VIP Paper Check (VPCS)",
-        "zh-CN": "重庆查重-维普"
+        "zh-CN": "维普查重"
       },
       "description": {
         "en": "Self-service connector & skill for VIP Paper Check System (VPCS): real-time pricing across 24 plagiarism, AIGC, GB/T 7713 formatting, Zhenzhi peer-review, and reference/data-integrity products, automated order creation with WeChat Pay checkout, merchant order recovery, and report verification.",
@@ -26,14 +26,14 @@
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1798794444,
+          "publishTimestamp": 1798796135,
           "engines": {
             "dsh": ">=0.2.0"
           },
           "source": {
             "type": "git",
             "url": "https://github.com/zslzxy/dsh-cqccjy-weipu-paper-check",
-            "commit": "0dc891e1bb7d7d6a1db0dfce98a48381a3ba19a4"
+            "commit": "38c5dd3b7977c0e55cfc4a142ad5d29fabb55e53"
           }
         }
       ]
@@ -42,7 +42,7 @@
       "name": "dsh-cqccjy-wanfang-paper-check",
       "title": {
         "en": "Wanfang Paper Check",
-        "zh-CN": "重庆查重-万方"
+        "zh-CN": "万方查重"
       },
       "description": {
         "en": "Official self-service connector & skill for Wanfang Data Plagiarism and Text AIGC Detection: real-time per-1,000-char pricing, automated manuscript parsing and WeChat Pay checkout URL generation, merchant order recovery, and 4-segment report code verification.",
@@ -55,14 +55,14 @@
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1798794444,
+          "publishTimestamp": 1798796135,
           "engines": {
             "dsh": ">=0.2.0"
           },
           "source": {
             "type": "git",
             "url": "https://github.com/zslzxy/dsh-cqccjy-wanfang-paper-check",
-            "commit": "731b4fdffb33d89a3a275108673a5ae996eb0048"
+            "commit": "d5d5a57b2ccf418cb1f76eb399a23ec876cad99c"
           }
         }
       ]

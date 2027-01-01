@@ -15,8 +15,8 @@ https://zslzxy.github.io/cqccjy-paper-check-dsh-marketplace/index.json
 
 | 插件名称 | GitHub 仓库 | 一键安装命令 | 远程 MCP 地址（免鉴权） | 主站 |
 |---|---|---|---|---|
-| **重庆查重-维普** (`dsh-cqccjy-weipu-paper-check`) | [zslzxy/dsh-cqccjy-weipu-paper-check](https://github.com/zslzxy/dsh-cqccjy-weipu-paper-check) | `dsh plugin --profile web add https://github.com/zslzxy/dsh-cqccjy-weipu-paper-check.git` | `https://vpcs.cqccjy.cn/api/mcp/weipu` | [vpcs.cqccjy.cn](https://vpcs.cqccjy.cn) |
-| **重庆查重-万方** (`dsh-cqccjy-wanfang-paper-check`) | [zslzxy/dsh-cqccjy-wanfang-paper-check](https://github.com/zslzxy/dsh-cqccjy-wanfang-paper-check) | `dsh plugin --profile web add https://github.com/zslzxy/dsh-cqccjy-wanfang-paper-check.git` | `https://wanfang.cqccjy.cn/api/mcp/wanfang` | [wanfang.cqccjy.cn](https://wanfang.cqccjy.cn) |
+| **维普查重** (`dsh-cqccjy-weipu-paper-check`) | [zslzxy/dsh-cqccjy-weipu-paper-check](https://github.com/zslzxy/dsh-cqccjy-weipu-paper-check) | `dsh plugin --profile web add https://github.com/zslzxy/dsh-cqccjy-weipu-paper-check.git` | `https://vpcs.cqccjy.cn/api/mcp/weipu` | [vpcs.cqccjy.cn](https://vpcs.cqccjy.cn) |
+| **万方查重** (`dsh-cqccjy-wanfang-paper-check`) | [zslzxy/dsh-cqccjy-wanfang-paper-check](https://github.com/zslzxy/dsh-cqccjy-wanfang-paper-check) | `dsh plugin --profile web add https://github.com/zslzxy/dsh-cqccjy-wanfang-paper-check.git` | `https://wanfang.cqccjy.cn/api/mcp/wanfang` | [wanfang.cqccjy.cn](https://wanfang.cqccjy.cn) |
 
 ## 离线包 / 纯 Skill 下载
 
