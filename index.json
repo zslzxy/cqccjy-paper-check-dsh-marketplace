@@ -2,11 +2,11 @@
   "format": 1,
   "title": {
     "en": "CQCCJY Academic Paper Check Plugins",
-    "zh-CN": "重庆查重检测综合平台插件源（维普 & 万方）"
+    "zh-CN": "重庆查重检测综合平台插件源（维普 & 万方 & 知网）"
   },
   "description": {
-    "en": "Official DeepSeek Harness MCP + Skill bundles for VIP Paper Check (VPCS) and Wanfang Data Paper Check.",
-    "zh-CN": "维普论文检测与万方论文检测官方 DeepSeek Harness 插件源。"
+    "en": "Official DeepSeek Harness MCP + Skill bundles for VIP Paper Check (VPCS), Wanfang Data Paper Check, and CNKI Paper Check.",
+    "zh-CN": "维普论文检测、万方论文检测与知网论文检测官方 DeepSeek Harness 插件源。"
   },
   "plugins": [
     {
@@ -63,6 +63,35 @@
             "type": "git",
             "url": "https://github.com/zslzxy/dsh-cqccjy-wanfang-paper-check",
             "commit": "d5d5a57b2ccf418cb1f76eb399a23ec876cad99c"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-cqccjy-cnki-paper-check",
+      "title": {
+        "en": "CNKI Paper Check",
+        "zh-CN": "知网查重"
+      },
+      "description": {
+        "en": "Self-service connector and skill for CNKI plagiarism and AIGC detection on cnki.cqccjy.cn: live per-article pricing and product codes, 80k-char AIGC boundary checks, multipart upload order creation, order recovery, and official report verification.",
+        "zh-CN": "知网论文检测（本科/专科、硕博、期刊、AIGC 风险检测及 8 万字符及以上长文 AIGC）自助服务：实时查询当前站点在售 product_code 与按篇价格、精确编码校验字数与格式边界、一次性 HMAC 签名直传建单并直达支付页、商户单号免登录找回报告与官方编号真伪核验。"
+      },
+      "homepage": "https://cnki.cqccjy.cn",
+      "dist-tags": {
+        "latest": "1.0.0"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798800930,
+          "engines": {
+            "dsh": ">=0.2.0"
+          },
+          "source": {
+            "type": "git",
+            "url": "https://github.com/zslzxy/dsh-cqccjy-cnki-paper-check",
+            "commit": "1fb70c9a7c4dc577168e373dd2a0ea1e32d9583f"
           }
         }
       ]
