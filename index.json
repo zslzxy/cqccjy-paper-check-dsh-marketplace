@@ -1,0 +1,71 @@
+{
+  "format": 1,
+  "title": {
+    "en": "CQCCJY Academic Paper Check Plugins",
+    "zh-CN": "重庆查重检测综合平台插件源（维普 & 万方）"
+  },
+  "description": {
+    "en": "Official DeepSeek Harness MCP + Skill bundles for VIP Paper Check (VPCS) and Wanfang Data Paper Check.",
+    "zh-CN": "维普论文检测与万方论文检测官方 DeepSeek Harness 插件源。"
+  },
+  "plugins": [
+    {
+      "name": "dsh-cqccjy-weipu-paper-check",
+      "title": {
+        "en": "VIP Paper Check (VPCS)",
+        "zh-CN": "重庆查重-维普"
+      },
+      "description": {
+        "en": "Self-service connector & skill for VIP Paper Check System (VPCS): real-time pricing across 24 plagiarism, AIGC, GB/T 7713 formatting, Zhenzhi peer-review, and reference/data-integrity products, automated order creation with WeChat Pay checkout, merchant order recovery, and report verification.",
+        "zh-CN": "维普论文查重（文字复制比/去除本人已发表）、AIGC检测、GB/T 7713格式检测、斟知智评与GB/T 7714参考文献/数据图像专项检测5类24款产品实时报价、精确选版建单直达微信扫码支付、商户单号找回报告与官方报告编码验真（个人自查不收录入库）。"
+      },
+      "homepage": "https://vpcs.cqccjy.cn",
+      "dist-tags": {
+        "latest": "1.0.0"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798794444,
+          "engines": {
+            "dsh": ">=0.2.0"
+          },
+          "source": {
+            "type": "git",
+            "url": "https://github.com/zslzxy/dsh-cqccjy-weipu-paper-check",
+            "commit": "0dc891e1bb7d7d6a1db0dfce98a48381a3ba19a4"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-cqccjy-wanfang-paper-check",
+      "title": {
+        "en": "Wanfang Paper Check",
+        "zh-CN": "重庆查重-万方"
+      },
+      "description": {
+        "en": "Official self-service connector & skill for Wanfang Data Plagiarism and Text AIGC Detection: real-time per-1,000-char pricing, automated manuscript parsing and WeChat Pay checkout URL generation, merchant order recovery, and 4-segment report code verification.",
+        "zh-CN": "万方数据论文相似性查重（本科/硕博/高职高专/期刊/职称去除本人已发表/新文献/专著/课程作业版）与文本AIGC检测实时千字测算、自动解析建单直达微信扫码支付界面、商户单号免登录找回报告与万方四段编号官网验真（个人自查不收录入库）。"
+      },
+      "homepage": "https://wanfang.cqccjy.cn",
+      "dist-tags": {
+        "latest": "1.0.0"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798794444,
+          "engines": {
+            "dsh": ">=0.2.0"
+          },
+          "source": {
+            "type": "git",
+            "url": "https://github.com/zslzxy/dsh-cqccjy-wanfang-paper-check",
+            "commit": "731b4fdffb33d89a3a275108673a5ae996eb0048"
+          }
+        }
+      ]
+    }
+  ]
+}
